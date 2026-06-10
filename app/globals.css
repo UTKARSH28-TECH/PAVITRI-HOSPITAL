@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(15, 130, 255, 0.08), transparent 36%),
+    radial-gradient(circle at right 10%, rgba(23, 166, 160, 0.08), transparent 28%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(15, 130, 255, 0.16);
+}
+
+.glass-panel {
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.section-shell {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-padding {
+  @apply py-20 sm:py-24;
+}
+
+.card-border {
+  border: 1px solid rgba(217, 230, 242, 0.8);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
